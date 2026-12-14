@@ -1,3 +1,8 @@
 [
+  { "repo": "dashverse-demo-exemplary", "ref": "d3db1df4203ea5ed5cc7f9e273e55fd09f5317f5", "secret": "DASHVERSE_TOKEN_EXEMPLARY" },
+  { "repo": "dashverse-demo-pipeline", "ref": "950787560cc9ae59438f5cf1ed49d8057ae38278", "secret": "DASHVERSE_TOKEN_PIPELINE" },
+  { "repo": "dashverse-demo-thesis", "ref": "c4609575757583ed59c15591ee6857ed6b01da1e", "secret": "DASHVERSE_TOKEN_THESIS" },
+  { "repo": "dashverse-demo-simulation", "ref": "a8acb877401f37946866307027c07cdd690e13f4", "secret": "DASHVERSE_TOKEN_SIMULATION" },
+  { "repo": "dashverse-demo-simulation", "ref": "9136d02547c7777a381b31a80a7cac00d0145eaa", "secret": "DASHVERSE_TOKEN_SIMULATION" },
   { "repo": "dashverse-demo-simulation", "ref": "69befc152d8919d63cfb0679a0f258c335cada99", "secret": "DASHVERSE_TOKEN_SIMULATION" }
 ]

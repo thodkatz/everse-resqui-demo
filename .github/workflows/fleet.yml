@@ -41,7 +41,7 @@ jobs:
 
       - name: Check software quality indicators
         id: quality
-        uses: BiodataAnalysisGroup/eosc-arena-software-quality-action@dashverse-upload
+        uses: BiodataAnalysisGroup/eosc-arena-software-quality-action@dashverse-v1.2
         with:
           config: .resqui.json
           fail-on: fail,not_run
