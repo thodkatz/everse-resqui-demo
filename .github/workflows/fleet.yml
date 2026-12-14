@@ -5,7 +5,7 @@ name: Assess the demo fleet
 # Each repository keeps its own .resqui.json (its own indicator set) and
 # uploads with its own DashVERSE token (its own user and project).
 # Commit a change to fleet.json (for example a new ref) to run it again.
-# Last re-run: 2026-12-14, action branch dashverse-v1.2 with resqui v0.3.0+biodata.3.
+# Last re-run: 2026-12-14 (run 49302421923), action branch dashverse-v1.2 = v1.2.0.
 # No pull_request trigger: a public repository must not run fork code on a
 # self-hosted runner.
 on:
@@ -42,7 +42,7 @@ jobs:
 
       - name: Check software quality indicators
         id: quality
-        uses: BiodataAnalysisGroup/eosc-arena-software-quality-action@dashverse-v1.2
+        uses: BiodataAnalysisGroup/eosc-arena-software-quality-action@v1
         with:
           config: .resqui.json
           fail-on: fail,not_run
